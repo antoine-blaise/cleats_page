@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cleats Nairobi | Premium Football Cleats</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" href="Favion.png" type="image/png">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans&display=swap" rel="stylesheet">
+    
+    <!-- Your custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- HEADER SECTION -->
+    <header class="header">
+        <!-- Navigation Menu -->
+        <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <img src="Pic4.png" alt="Cleats Nairobi" height="40" class="d-inline-block align-text-top me-2">
+                    Cleats Nairobi
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#products">Products</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#"><i class="fas fa-shopping-cart"></i></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero-section py-5">
+        <div class="container mt-5 pt-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold mb-3">Your Home for Premium Football Footwear</h1>
+                    <p class="lead mb-4">Featuring official cleats from <strong>Nike, Adidas, and Puma</strong>, our curated selection is designed for players who demand quality, style, and comfort. Perform at your best. Look great doing it.</p>
+                    <a href="#products" class="btn btn-primary btn-lg">Explore Our Products <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img src="Pic1.png" alt="Premium Football Cleats" class="img-fluid rounded hero-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+    <section id="products" class="products-section py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">Our Premium Collection</h2>
+            
+            <!-- Brand Filter -->
+            <div class="text-center mb-4">
+                <div class="btn-group" role="group" aria-label="Brand filter">
+                    <button type="button" class="btn btn-outline-primary filter-btn active" data-filter="all">All Brands</button>
+                    <button type="button" class="btn btn-outline-primary filter-btn" data-filter="nike">Nike</button>
+                    <button type="button" class="btn btn-outline-primary filter-btn" data-filter="adidas">Adidas</button>
+                    <button type="button" class="btn btn-outline-primary filter-btn" data-filter="puma">Puma</button>
+                </div>
+            </div>
+
+            <!-- Product Cards Grid - 3 PRODUCTS PER BRAND -->
+            <div class="row g-4 product-container">
+                <!-- Nike Product Cards (3 products) -->
+                <div class="col-md-6 col-lg-4 product-card" data-brand="nike">
+                    <div class="card h-100 product-card-inner">
+                        <div class="card-img-container">
+                            <img src="N1.png" class="card-img-top" alt="Nike Mercurial Superfly 10 Academy">
+                            <span class="brand-badge bg-danger">Nike</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Nike Mercurial Superfly 10 Academy</h5>
+                            <p class="card-text flex-grow-1">Engineered for explosive speed with improved heel Air Zoom unit for propulsive feel.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="price">Ksh 4,500</span>
+                                <a href="#" class="btn btn-primary">Shop Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 product-card" data-brand="nike">
+                    <div class="card h-100 product-card-inner">
+                        <div class="card-img-container">
+                            <img src="N2.png" class="card-img-top" alt="Nike Premier 3">
+                            <span class="brand-badge bg-danger">Nike</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Nike Premier 3</h5>
+                            <p class="card-text flex-grow-1">Classic design with timeless silhouette crafted from supple leather for superior touch.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="price">Ksh 4,000</span>
+                                <a href="#" class="btn btn-primary">Shop Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 product-card" data-brand="nike">
+                    <div class="card h-100 product-card-inner">
+                        <div class="card-img-container">
+                            <img src="N3.png" class="card-img-top" alt="Nike Phantom 6 Low Club">
+                            <span class="brand-badge bg-danger">Nike</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Nike Phantom 6 Low Club</h5>
+                            <p class="card-text flex-grow-1">Upper molds to your foot for enhanced closeness and control during dribbling, passing, and shooting.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="price">Ksh 5,000</span>
+                                <a href="#" class="btn btn-primary">Shop Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Adidas Product Cards (3 products) -->
+                <div class="col-md-6 col-lg-4 product-card" data-brand="adidas">
+                    <div class="card h-100 product-card-inner">
+                        <div class="card-img-container">
+                            <img src="A1.png" class="card-img-top" alt="Adidas Predator Elite">
+                            <span class="brand-badge bg-warning">Adidas</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Adidas Predator Elite</h5>
+                            <p class="card-text flex-grow-1">The controller boot that dictates play with power & spin. Hybrid tongue for clean strikes.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="price">Ksh 3,950</span>
+                                <a href="#" class="btn btn-primary">Shop Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 product-card" data-brand="adidas">
+                    <div class="card h-100 product-card-inner">
+                        <div class="card-img-container">
+                            <img src="A2.png" class="card-img-top" alt="Adidas F50 Elite">
+                            <span class="brand-badge bg-warning">Adidas</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Adidas F50 Elite</h5>
+                            <p class="card-text flex-grow-1">The speedster boot for explosive pace & agility. Ultra-thin upper for lightweight feel.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="price">Ksh 4,200</span>
+                                <a href="#" class="btn btn-primary">Shop Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 product-card" data-brand="adidas">
+                    <div class="card h-100 product-card-inner">
+                        <div class="card-img-container">
+                            <img src="A3.png" class="card-img-top" alt="Adidas Copa Pure 3">
+                            <span class="brand-badge bg-warning">Adidas</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Adidas Copa Pure 3</h5>
+                            <p class="card-text flex-grow-1">The purist boot with premium leather for a soft, adaptive, and luxurious feel.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="price">Ksh 4,150</span>
+                                <a href="#" class="btn btn-primary">Shop Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Puma Product Cards (3 products) -->
+                <div class="col-md-6 col-lg-4 product-card" data-brand="puma">
+                    <div class="card h-100 product-card-inner">
+                        <div class="card-img-container">
+                            <img src="P1.png" class="card-img-top" alt="Puma Ultra 6 Pro">
+                            <span class="brand-badge bg-success">Puma</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Puma Ultra 6 Pro Cage TT</h5>
+                            <p class="card-text flex-grow-1">Engineered for explosive speed and rapid directional changes on artificial surfaces.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="price">Ksh 4,000</span>
+                                <a href="#" class="btn btn-primary">Shop Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 product-card" data-brand="puma">
+                    <div class="card h-100 product-card-inner">
+                        <div class="card-img-container">
+                            <img src="P2.png" class="card-img-top" alt="Puma Future 9 Match">
+                            <span class="brand-badge bg-success">Puma</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Puma Future 9 Match</h5>
+                            <p class="card-text flex-grow-1">Engineered for intelligent playmaking and adaptive agility with revolutionary FUZIONFIT+.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="price">Ksh 4,250</span>
+                                <a href="#" class="btn btn-primary">Shop Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 product-card" data-brand="puma">
+                    <div class="card h-100 product-card-inner">
+                        <div class="card-img-container">
+                            <img src="P3.png" class="card-img-top" alt="Puma Future 8 Match Playmakers">
+                            <span class="brand-badge bg-success">Puma</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Puma Future 8 Match Playmakers</h5>
+                            <p class="card-text flex-grow-1">Built for the creative orchestrator, delivers enhanced touch and adaptive support.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto">
+                                <span class="price">Ksh 5,000</span>
+                                <a href="#" class="btn btn-primary">Shop Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact-section py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Contact Us</h2>
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="card h-100 text-center">
+                        <div class="card-body">
+                            <i class="fas fa-map-marker-alt fa-3x mb-3 text-primary"></i>
+                            <h5 class="card-title">Visit Our Store</h5>
+                            <p class="card-text">Moi Avenue, Nairobi City, Kenya</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="card h-100 text-center">
+                        <div class="card-body">
+                            <i class="fas fa-phone fa-3x mb-3 text-primary"></i>
+                            <h5 class="card-title">Call Our Team</h5>
+                            <p class="card-text">+254 712 345 678</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="card h-100 text-center">
+                        <div class="card-body">
+                            <i class="fas fa-envelope fa-3x mb-3 text-primary"></i>
+                            <h5 class="card-title">Email Us</h5>
+                            <p class="card-text">cleatsnairobi@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Cleats Nairobi</h5>
+                    <p>Your home for premium football footwear. Find your perfect pair. Perform at your best.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-0">&copy; 2025 Cleats Nairobi. All rights reserved.</p>
+                    <div class="social-icons mt-2">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle with Popper (FIXED SCRIPT TAG) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    
+    <!-- Custom JavaScript (FIXED SCRIPT TAG) -->
+    <script>
+        // Product Filter Functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const productCards = document.querySelectorAll('.product-card');
+            
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Remove active class from all buttons
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    // Add active class to clicked button
+                    this.classList.add('active');
+                    
+                    const filterValue = this.getAttribute('data-filter');
+                    
+                    // Show/hide products based on filter
+                    productCards.forEach(card => {
+                        if (filterValue === 'all' || card.getAttribute('data-brand') === filterValue) {
+                            card.style.display = 'block';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+            
+            // Smooth scrolling for navigation links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 70,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+            
+            // Navbar background on scroll
+            window.addEventListener('scroll', function() {
+                const navbar = document.querySelector('.navbar');
+                if (window.scrollY > 50) {
+                    navbar.classList.add('navbar-scrolled');
+                } else {
+                    navbar.classList.remove('navbar-scrolled');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
